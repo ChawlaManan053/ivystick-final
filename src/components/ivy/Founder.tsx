@@ -12,11 +12,6 @@ export function Founder() {
       <div className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-96 w-96 rounded-full bg-gold/10 blur-[130px]" />
       <div className="relative mx-auto max-w-4xl px-5 text-center">
         <div>
-          <Reveal>
-            <div className="mb-4 inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.25em] text-gold-soft">
-              <span className="h-1.5 w-1.5 rounded-full bg-gold" /> Meet Our Founder
-            </div>
-          </Reveal>
           <Reveal delay={0.05}>
             <h2 className="font-display text-3xl font-semibold leading-tight text-foreground sm:text-5xl">
               Transforming ambitious students into <span className="text-gradient-gold">global scholars</span>

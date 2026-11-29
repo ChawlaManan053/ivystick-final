@@ -7,6 +7,7 @@ import { Hero } from "@/components/ivy/Hero";
 import { Marquee } from "@/components/ivy/Marquee";
 import { About } from "@/components/ivy/About";
 import { Founder } from "@/components/ivy/Founder";
+import { Destinations } from "@/components/ivy/Destinations";
 import { Programs } from "@/components/ivy/Programs";
 import { Services } from "@/components/ivy/Services";
 import { WhyChoose } from "@/components/ivy/WhyChoose";
@@ -34,6 +35,7 @@ function Index() {
         <Marquee />
         <About />
         <Founder />
+        <Destinations />
         <Programs />
         <Services />
         <WhyChoose />
